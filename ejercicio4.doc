@@ -1,0 +1,5 @@
+Las caracteristicas de la OOP utilizadas fueron: abstraccion para representar los elementos esenciales dentro de objetos en este caso se abstrae el concepto de una tarea en la función constructora Task;
+encapsulamiento para agrupar datos y metodos dentro de un objeto en este caso en la funcion task; herencia: en este trabajo, la función constructora TaskPrioritaria hereda de Task usando Object.create();
+polimorfismo:en este trabajo, TaskPrioritaria sobrescribe el método mostrarDetalles() de Task para incluir información adicional;
+modularidad:esto permite mantener el código organizado, fácil de entender y de mantener, aplicando el principio de responsabilidad única.
+No implemente características como el encapsulamiento estricto, la composición o las interfaces ya que no las consideraba indispensables para el objetivo del trabajo y su omisión permite mantener el código más claro y didáctico.

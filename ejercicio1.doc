@@ -1,0 +1,6 @@
+1. Generalización simbólica: En JavaScript orientado a objetos, las reglas se basan en un modelo de prototipos en lugar de clases tradicionales.
+Los objetos pueden heredar de otros mediante la cadena de prototipos, y las clases (class) son solo una sintaxis más cómoda para manejar esa herencia.
+Todo en el lenguaje puede comportarse como un objeto, incluso las funciones.
+
+2. Creencias de los profesionales: Los desarrolladores valoran de JavaScript su flexibilidad y dinamismo, ya que permite modificar objetos en tiempo de ejecución y combinar distintos estilos (orientado a objetos, funcional, imperativo).
+También se destaca su versatilidad y su adaptación al entorno web, lo que lo hace práctico y accesible frente a otros lenguajes más rígidos.
